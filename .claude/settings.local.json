@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/aaa_alpha/00000_coding/**)",
+      "Read(//d/aaa_alpha/**)",
+      "Bash(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopBackEnd\")",
+      "Bash(export JAVA_HOME=\"/c/Program Files/Java/jdk-17\")",
+      "Bash(./mvnw -q -o -DskipTests compile)",
+      "Bash(./mvnw -o -DskipTests compile)",
+      "Bash(echo \"=== EXIT: $? ===\")",
+      "Bash(./mvnw -o -DskipTests clean compile)",
+      "Bash(curl -s -X POST http://localhost:8080/auth/login -H \"Content-Type: application/json\" -d '{\"username\":\"admin\",\"password\":\"sai\"}')",
+      "Bash(taskkill //F //IM java.exe)",
+      "PowerShell(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopFrontend\"; $env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 45)",
+      "PowerShell(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopFrontend\"; $env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 12)",
+      "PowerShell(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopFrontend\"; $env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm install recharts 2>&1 | Select-Object -Last 20)",
+      "PowerShell(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopFrontend\"; $env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 30)",
+      "PowerShell(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopFrontend\"; $env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-Object -Last 14)",
+      "PowerShell(cd \"d:/aaa_alpha/00000_coding/PetShope_SpringBoot/PetShopFrontend\"; $env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build 2>&1 | Select-String -Pattern \"error|built in\" | Select-Object -Last 10)"
+    ]
+  }
+}

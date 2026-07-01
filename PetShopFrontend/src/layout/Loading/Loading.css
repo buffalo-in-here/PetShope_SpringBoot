@@ -1,0 +1,22 @@
+.app-loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #48606d;
+  font-weight: 700;
+}
+
+.app-loading span {
+  width: 18px;
+  height: 18px;
+  border: 3px solid #d6e0e2;
+  border-top-color: #2f5f73;
+  border-radius: 999px;
+  animation: app-loading-spin 0.8s linear infinite;
+}
+
+@keyframes app-loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

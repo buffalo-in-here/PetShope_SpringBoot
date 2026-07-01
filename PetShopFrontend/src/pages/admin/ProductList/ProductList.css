@@ -1,0 +1,6 @@
+.product-list-page img {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  object-fit: cover;
+}

@@ -1,0 +1,13 @@
+.app-header {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e3e9ef;
+  background: #fff;
+  padding: 0 24px;
+}
+
+.app-header strong {
+  color: #1f2f39;
+  font-size: 20px;
+}

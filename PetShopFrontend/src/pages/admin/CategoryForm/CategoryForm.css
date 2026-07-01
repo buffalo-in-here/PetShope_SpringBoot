@@ -1,0 +1,6 @@
+.category-form-page label {
+  display: grid;
+  gap: 8px;
+  color: #40535e;
+  font-weight: 800;
+}

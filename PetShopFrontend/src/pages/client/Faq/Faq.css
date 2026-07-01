@@ -1,0 +1,38 @@
+.faq-page {
+  padding: 72px clamp(18px, 5vw, 72px) 24px;
+}
+
+.faq-title {
+  max-width: 840px;
+}
+
+.faq-title h1 {
+  margin: 10px 0 28px;
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 950;
+  letter-spacing: -0.06em;
+}
+
+.faq-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.faq-list article {
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgba(46, 62, 54, 0.09);
+  padding: 24px;
+}
+
+.faq-list p {
+  color: #62746c;
+  line-height: 1.7;
+}
+
+@media (max-width: 820px) {
+  .faq-list {
+    grid-template-columns: 1fr;
+  }
+}

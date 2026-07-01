@@ -1,0 +1,63 @@
+.contact-edit-page {
+  display: grid;
+  grid-template-columns: 0.85fr 1fr;
+  gap: 40px;
+  padding: 76px clamp(18px, 5vw, 72px) 24px;
+}
+
+.contact-edit-page h1 {
+  margin: 10px 0 18px;
+  font-size: clamp(36px, 6vw, 62px);
+  font-weight: 950;
+  letter-spacing: -0.06em;
+}
+
+.contact-edit-page p {
+  color: #60726b;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.contact-edit-notice {
+  display: inline-flex;
+  border-radius: 999px;
+  background: #eef8f1;
+  color: #2f6d45;
+  padding: 10px 14px;
+}
+
+.contact-edit-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgba(46, 62, 54, 0.09);
+  padding: 28px;
+}
+
+.contact-edit-form label {
+  display: grid;
+  gap: 8px;
+  color: #40534a;
+  font-weight: 900;
+}
+
+.contact-edit-form input,
+.contact-edit-form textarea {
+  border: 1px solid #dce8e1;
+  border-radius: 14px;
+  padding: 13px 14px;
+}
+
+.contact-edit-full,
+.contact-edit-form button {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 860px) {
+  .contact-edit-page,
+  .contact-edit-form {
+    grid-template-columns: 1fr;
+  }
+}

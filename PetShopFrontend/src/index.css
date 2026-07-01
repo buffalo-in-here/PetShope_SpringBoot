@@ -1,0 +1,208 @@
+:root {
+  /* Palette */
+  --brand: #2f8f5b;
+  --brand-dark: #246b45;
+  --brand-soft: #e7f2ec;
+  --ink: #20302a;
+  --ink-soft: #5d6b63;
+  --surface: #ffffff;
+  --bg: #f1f6f2;
+  --border: #e2e9e3;
+
+  --font-body: "Be Vietnam Pro", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-head: "Be Vietnam Pro", "Segoe UI", Tahoma, system-ui, sans-serif;
+
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  font-size: 15.5px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-head);
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 1.2rem + 1.8vw, 2.6rem);
+}
+
+h2 {
+  font-size: clamp(1.35rem, 1rem + 1vw, 1.8rem);
+}
+
+p {
+  color: var(--ink-soft);
+}
+
+a {
+  color: var(--brand-dark);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: var(--brand);
+}
+
+::selection {
+  background: var(--brand);
+  color: #fff;
+}
+
+/* Nút dạng link (dùng ở bảng quản trị) */
+.link-button {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: #c0392b;
+  font: inherit;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
+
+/* Polish nhẹ cho component bootstrap dùng chung */
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-success,
+.btn-primary {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  box-shadow: 0 4px 6px -1px rgba(47, 143, 91, 0.15), 0 2px 4px -1px rgba(47, 143, 91, 0.1);
+}
+
+.btn-success:hover,
+.btn-primary:hover,
+.btn-success:focus,
+.btn-primary:focus {
+  background-color: var(--brand-dark);
+  border-color: var(--brand-dark);
+  box-shadow: 0 10px 15px -3px rgba(47, 143, 91, 0.25), 0 4px 6px -2px rgba(47, 143, 91, 0.15);
+}
+
+.btn-outline-success,
+.btn-outline-primary {
+  color: var(--brand-dark);
+  border-color: var(--brand);
+}
+
+.btn-outline-success:hover,
+.btn-outline-primary:hover {
+  background-color: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+.form-control,
+.form-select {
+  border-radius: 10px;
+  border-color: var(--border);
+  padding: 0.55rem 0.85rem;
+  transition: all 0.15s ease-in-out;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px rgba(47, 143, 91, 0.12);
+}
+
+/* Thanh cuộn mảnh, hợp tông */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c4d3c9 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #c4d3c9;
+  border-radius: 8px;
+}
+
+/* --- Premium Animations & Effects --- */
+@keyframes floatPet {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulseTag {
+  0% { box-shadow: 0 0 0 0 rgba(229, 139, 63, 0.5); }
+  70% { box-shadow: 0 0 0 8px rgba(229, 139, 63, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(229, 139, 63, 0); }
+}
+
+.animate-float {
+  animation: floatPet 4s ease-in-out infinite;
+}
+
+.animate-slideup {
+  animation: slideInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-pulsetag {
+  animation: pulseTag 2s infinite;
+}

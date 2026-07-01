@@ -1,0 +1,10 @@
+.app-footer {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #e3e9ef;
+  color: #72828d;
+  background: #fff;
+  font-size: 14px;
+}
